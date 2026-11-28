@@ -9,7 +9,7 @@ plugins {
     alias(libs.plugins.publish)
 }
 
-val libraryVersion = "1.1.7"
+val libraryVersion = "1.1.8-SNAPSHOT"
 
 android {
     namespace = "com.irurueta.android.recyclerviewmanager"
