@@ -2,6 +2,16 @@
 
 NOTE: This documentation was generated with the assistance of AI. Please report any inaccuracies.
 
+== 1.1.7
+
+* ♻️ Updated build tooling to Gradle 9.9.3 and Android Gradle Plugin 9.5.3. The `RecyclerViewManager` API is
+  unchanged and apps don't need to change anything.
+* ♻️ The sample app now uses Compose BOM 2026.11.01 and is compiled against Android SDK 37.1. The library itself is
+  still compiled against SDK 37.
+* 🐛 Fixed the release pipeline: a code-analysis step was failing and stopped artifacts from being published.
+  1.1.6 never reached Maven Central because of it, so 1.1.7 is the first published version with the 1.1.6 changes
+  below.
+
 == 1.1.6
 
 * ♻️ Compiled against Android SDK 37. `minSdk` and `targetSdk` are unchanged, so apps don't need to change anything.
