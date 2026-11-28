@@ -22,8 +22,8 @@ android {
         applicationId = "com.irurueta.android.recyclerviewmanager.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 9
-        versionName = "1.2.0-SNAPSHOT"
+        versionCode = 10
+        versionName = "1.1.7"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
