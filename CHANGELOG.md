@@ -7,6 +7,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.1.7] - 2026-11-28
+
+### Changed
+
+- Build toolchain updated to Gradle 9.9.3 and Android Gradle Plugin 9.5.3.
+- Sample app updated to Compose BOM 2026.11.01 and compiled against Android SDK 37.1, as that BOM requires. The
+  library itself is still compiled against SDK 37; `minSdk` and `targetSdk` are unchanged.
+
+### Fixed
+
+- SonarCloud analysis no longer indexes the source directories twice. The failure aborted the build pipeline before
+  publishing, so 1.1.6 was never published to Maven Central; 1.1.7 is the first published version that includes the
+  1.1.6 changes.
+
 ## [1.1.6] - 2026-11-18
 
 ### Added
@@ -101,7 +115,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Publication to Maven Central as `com.irurueta:irurueta-android-recycler-view-manager`, with Dokka-generated API
   documentation.
 
-[Unreleased]: https://github.com/albertoirurueta/irurueta-android-recycler-view-manager/compare/1.1.6...HEAD
+[Unreleased]: https://github.com/albertoirurueta/irurueta-android-recycler-view-manager/compare/1.1.7...HEAD
+[1.1.7]: https://github.com/albertoirurueta/irurueta-android-recycler-view-manager/compare/1.1.6...1.1.7
 [1.1.6]: https://github.com/albertoirurueta/irurueta-android-recycler-view-manager/compare/1.1.5...1.1.6
 [1.1.5]: https://github.com/albertoirurueta/irurueta-android-recycler-view-manager/compare/1.1.3...1.1.5
 [1.1.3]: https://github.com/albertoirurueta/irurueta-android-recycler-view-manager/compare/1.1.2...1.1.3
