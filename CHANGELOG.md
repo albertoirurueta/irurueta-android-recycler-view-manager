@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Build toolchain updated to Gradle 9.9.3 and Android Gradle Plugin 9.5.3.
+- Sample app updated to Compose BOM 2026.11.01 and compiled against Android SDK 37.1, as that BOM requires. The
+  library itself is still compiled against SDK 37; `minSdk` and `targetSdk` are unchanged.
+
 ## [1.1.6] - 2026-11-18
 
 ### Added
